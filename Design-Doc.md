@@ -86,21 +86,21 @@ Helmet Detection - Tensorflow YOLOv3 [Github](https://github.com/rafiuddinkhan/Y
 
 2) Frontend - React Native(카메라)
 
-[Link1](https://coding-dahee.tistory.com/147)
+- [Link1](https://coding-dahee.tistory.com/147)
 
-[Link2](https://github.com/react-native-camera/react-native-camera)
+- [Link2](https://github.com/react-native-camera/react-native-camera)
 
 3) Real Time Image Classification with TensorFlow and React-Native
 
-[Link1](https://www.linkedin.com/pulse/real-time-image-classification-tensorflow-daniel-wind/?utm_campaign=React%2BNative%2BNow&utm_medium=web&utm_source=React_Native_Now_69)
+- [Link1](https://www.linkedin.com/pulse/real-time-image-classification-tensorflow-daniel-wind/?utm_campaign=React%2BNative%2BNow&utm_medium=web&utm_source=React_Native_Now_69)
 
-[Link2](https://medium.com/@namar/high-performance-image-classification-with-react-native-336db0a96cd)
+- [Link2](https://medium.com/@namar/high-performance-image-classification-with-react-native-336db0a96cd)
 
 4) Map 길찾기 API
 
-Kakao map : [Kakao](https://github.com/Musma/react-kakao-maps)
+- Kakao map : [Kakao](https://github.com/Musma/react-kakao-maps)
 
-Naver Direction API : [Naver](https://github.com/zeakd/react-naver-maps)
+- Naver Direction API : [Naver](https://github.com/zeakd/react-naver-maps)
 
 ### 4. PoC
 helmet classifying
