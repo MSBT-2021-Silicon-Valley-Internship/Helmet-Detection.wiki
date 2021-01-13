@@ -1,4 +1,4 @@
-**#Project name : Helmet-Recognition-AI**
+# Project name : Helmet-Recognition-AI
 
 ## Team
 ### Team name : MSBT(머쉬벤팀)
@@ -9,7 +9,7 @@
 * 김효진
 
 ## Project Description
-###Helmet-Recognition-AI
+### Helmet-Recognition-AI
 
-##Prototype
+## Prototype
 
