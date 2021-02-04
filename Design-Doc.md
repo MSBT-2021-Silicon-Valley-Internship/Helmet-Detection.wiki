@@ -21,26 +21,15 @@ Welcome to the Helmet-Recognition-AI wiki!
 ### Architecture
 ![8](https://user-images.githubusercontent.com/48934522/106883289-252aa480-6723-11eb-8ce0-3b44fb7c7b9b.png)
 
-### 기술
-1) YOLO v5
-
-Helmet Detection - YOLOv5 [Github](https://github.com/ultralytics/yolov5)
-
-2) Frontend - React
-
-- [Link1](https://coding-dahee.tistory.com/147)
-
-- [Link2](https://github.com/react-native-camera/react-native-camera)
-
-### 4. PoC
-helmet classifying
+## 4. PoC
+helmet detection
 
 ![9](https://user-images.githubusercontent.com/48934522/104152065-e5251a00-5421-11eb-9bc1-654e1b0932ca.png)
 
-### 5. 상업성
-기존의 전동 킥보드, 자전거 대여 플랫폼에 기능 추가 문의.
+## 5. 상업성
+기존의 전동 킥보드, 자전거 대여 플랫폼에 기능 추가 문의
 
-### 6. 최종 목표
+## 6. 최종 목표
 Pytorch, YOLO v5를 활용하여 Helmet 착용 여부 확인하는 코드 작성
 
 풀스택 개발을 통해 프로젝트 완성
