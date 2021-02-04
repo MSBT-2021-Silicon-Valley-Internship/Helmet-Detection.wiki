@@ -13,5 +13,3 @@ Helmet-Recognition-AI
 ## Project Description
 Helmet-Recognition-AI
 
-## Prototype
-
