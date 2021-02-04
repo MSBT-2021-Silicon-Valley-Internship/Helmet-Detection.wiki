@@ -24,7 +24,7 @@ Welcome to the Helmet-Recognition-AI wiki!
 ## 4. PoC
 helmet detection
 
-![9](https://user-images.githubusercontent.com/48934522/104152065-e5251a00-5421-11eb-9bc1-654e1b0932ca.png)
+![9](https://user-images.githubusercontent.com/10113553/55484056-6a707d80-5645-11e9-919f-089026e82136.gif)
 
 ## 5. 상업성
 기존의 전동 킥보드, 자전거 대여 플랫폼에 기능 추가 문의
